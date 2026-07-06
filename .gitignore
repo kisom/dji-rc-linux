@@ -1,6 +1,7 @@
 dji-rc-joystick
 *.o
 build/
+result
 cmake-build-*/
 .idea/
 .claude/

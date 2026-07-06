@@ -68,6 +68,17 @@ cmake ..
 cmake --build .
 ```
 
+### Nix / NixOS
+
+```bash
+# Build the package
+nix build
+
+# Or enter a dev shell with cmake + ncurses and build manually
+nix develop          # flakes
+nix-shell            # classic
+```
+
 ## Usage
 
 Make sure the RC is powered on and connected to the same WiFi network as your computer.
