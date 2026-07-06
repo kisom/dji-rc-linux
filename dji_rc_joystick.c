@@ -1018,7 +1018,6 @@ int main(int argc, char *argv[])
         default:  usage(argv[0]); return 1;
         }
     }
-    DJI RM330 remote controller front view.png
     static char discovered_ip[64];
 
     if (optind < argc) {
